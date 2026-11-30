@@ -1,26 +1,17 @@
 {
   "feeds_fetched": {
-    "himalayas/product designer": "2026-11-30T08:16:56.036974+00:00",
-    "jobfound/all": "2026-11-30T08:16:56.036974+00:00",
-    "jobicy/designer": "2026-11-30T08:16:56.036974+00:00",
-    "jobspresso/design": "2026-11-30T08:16:56.036974+00:00",
-    "nodesk/design": "2026-11-30T08:16:56.036974+00:00",
-    "remoteok/design": "2026-11-30T08:16:56.036974+00:00",
-    "remotive/design": "2026-11-30T08:16:56.036974+00:00",
-    "uxjobs/design": "2026-11-30T08:16:56.036974+00:00",
-    "weworkremotely/remote-design-jobs": "2026-11-30T08:16:56.036974+00:00",
-    "workingnomads/design": "2026-11-30T08:16:56.036974+00:00"
+    "himalayas/product designer": "2026-11-30T21:29:08.787514+00:00",
+    "jobfound/all": "2026-11-30T21:29:08.787514+00:00",
+    "jobicy/designer": "2026-11-30T21:29:08.787514+00:00",
+    "jobspresso/design": "2026-11-30T21:29:08.787514+00:00",
+    "nodesk/design": "2026-11-30T21:29:08.787514+00:00",
+    "remoteok/design": "2026-11-30T21:29:08.787514+00:00",
+    "remotive/design": "2026-11-30T21:29:08.787514+00:00",
+    "uxjobs/design": "2026-11-30T21:29:08.787514+00:00",
+    "weworkremotely/remote-design-jobs": "2026-11-30T21:29:08.787514+00:00",
+    "workingnomads/design": "2026-11-30T21:29:08.787514+00:00"
   },
   "runs": [
-    {
-      "discovered": 15597,
-      "failed": 0,
-      "matched": 96,
-      "mode": "send",
-      "new_unsent": 77,
-      "sent": 0,
-      "started_at": "2026-11-14T10:25:35.004927+00:00"
-    },
     {
       "discovered": 15658,
       "failed": 0,
@@ -461,6 +452,15 @@
       "new_unsent": 63,
       "sent": 0,
       "started_at": "2026-11-30T08:16:56.036974+00:00"
+    },
+    {
+      "discovered": 16004,
+      "failed": 0,
+      "matched": 84,
+      "mode": "send",
+      "new_unsent": 62,
+      "sent": 1,
+      "started_at": "2026-11-30T21:29:08.787514+00:00"
     }
   ],
   "sent": {
@@ -510,6 +510,18 @@
       "tier": "Strong",
       "title": "UI/UX Designer",
       "url": "https://jobs.gem.com/accellor/am9icG9zdDrwNK_3bUq5KPb7I7UZvPBP",
+      "verified": true
+    },
+    "accenture|product designer|bengaluru": {
+      "company": "Accenture",
+      "message_id": "<010001a22e5d686e-5eaef07b-ab8c-444a-bee0-cc83d2b229d2-000000@email.amazonses.com>",
+      "score": 71.0,
+      "sent_at": "2026-11-30T21:29:08.787514+00:00",
+      "source_key": "uxjobs:accenture:product-designer-accenture-cv0j57",
+      "thread_id": "65c5f183-1cbc-45bf-b99f-06c4b2c365c2",
+      "tier": "Good",
+      "title": "Product Designer",
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Product-Designer_14969243",
       "verified": true
     },
     "aifise|product designer|bhilai chhattisgarh india": {
