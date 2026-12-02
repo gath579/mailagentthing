@@ -1,26 +1,17 @@
 {
   "feeds_fetched": {
-    "himalayas/product designer": "2026-12-01T10:54:02.064924+00:00",
-    "jobfound/all": "2026-12-01T10:54:02.064924+00:00",
-    "jobicy/designer": "2026-12-01T10:54:02.064924+00:00",
-    "jobspresso/design": "2026-12-01T10:54:02.064924+00:00",
-    "nodesk/design": "2026-12-01T10:54:02.064924+00:00",
-    "remoteok/design": "2026-12-01T10:54:02.064924+00:00",
-    "remotive/design": "2026-12-01T10:54:02.064924+00:00",
-    "uxjobs/design": "2026-12-01T10:54:02.064924+00:00",
-    "weworkremotely/remote-design-jobs": "2026-12-01T10:54:02.064924+00:00",
-    "workingnomads/design": "2026-12-01T10:54:02.064924+00:00"
+    "himalayas/product designer": "2026-12-02T08:59:49.803870+00:00",
+    "jobfound/all": "2026-12-02T08:59:49.803870+00:00",
+    "jobicy/designer": "2026-12-02T08:59:49.803870+00:00",
+    "jobspresso/design": "2026-12-02T08:59:49.803870+00:00",
+    "nodesk/design": "2026-12-02T08:59:49.803870+00:00",
+    "remoteok/design": "2026-12-02T08:59:49.803870+00:00",
+    "remotive/design": "2026-12-02T08:59:49.803870+00:00",
+    "uxjobs/design": "2026-12-02T08:59:49.803870+00:00",
+    "weworkremotely/remote-design-jobs": "2026-12-02T08:59:49.803870+00:00",
+    "workingnomads/design": "2026-12-02T08:59:49.803870+00:00"
   },
   "runs": [
-    {
-      "discovered": 11783,
-      "failed": 0,
-      "matched": 4,
-      "mode": "send",
-      "new_unsent": 3,
-      "sent": 0,
-      "started_at": "2026-11-14T21:28:36.255738+00:00"
-    },
     {
       "discovered": 15659,
       "failed": 0,
@@ -461,6 +452,15 @@
       "new_unsent": 59,
       "sent": 0,
       "started_at": "2026-12-01T10:54:02.064924+00:00"
+    },
+    {
+      "discovered": 15828,
+      "failed": 0,
+      "matched": 89,
+      "mode": "send",
+      "new_unsent": 67,
+      "sent": 1,
+      "started_at": "2026-12-02T08:59:49.803870+00:00"
     }
   ],
   "sent": {
@@ -642,6 +642,18 @@
       "tier": "Good",
       "title": "UI/UX Designer \u2013 Fresher",
       "url": "https://100.keka.com/careers/jobdetails/170616",
+      "verified": true
+    },
+    "cambly|product designer china team india remote|remote in": {
+      "company": "Cambly",
+      "message_id": "<010001a235fbb515-fd5d785e-1b25-4782-a9f0-0d356fb87962-000000@email.amazonses.com>",
+      "score": 69.0,
+      "sent_at": "2026-12-02T08:59:49.803870+00:00",
+      "source_key": "uxjobs:cambly:product-designer-china-team-india-remote-cambly-wn0v3s",
+      "thread_id": "b1c00e01-93be-413e-837c-40d809d384a1",
+      "tier": "Good",
+      "title": "Product Designer (China Team) | India (Remote)",
+      "url": "https://jobs.ashbyhq.com/cambly/fb0b54fc-60b2-4fba-b4e8-b921edf8b48d",
       "verified": true
     },
     "candescent|associate product designer|in bengaluru office": {
