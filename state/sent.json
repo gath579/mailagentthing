@@ -1,26 +1,17 @@
 {
   "feeds_fetched": {
-    "himalayas/product designer": "2026-12-02T08:59:49.803870+00:00",
-    "jobfound/all": "2026-12-02T08:59:49.803870+00:00",
-    "jobicy/designer": "2026-12-02T08:59:49.803870+00:00",
-    "jobspresso/design": "2026-12-02T08:59:49.803870+00:00",
-    "nodesk/design": "2026-12-02T08:59:49.803870+00:00",
-    "remoteok/design": "2026-12-02T08:59:49.803870+00:00",
-    "remotive/design": "2026-12-02T08:59:49.803870+00:00",
-    "uxjobs/design": "2026-12-02T08:59:49.803870+00:00",
-    "weworkremotely/remote-design-jobs": "2026-12-02T08:59:49.803870+00:00",
-    "workingnomads/design": "2026-12-02T08:59:49.803870+00:00"
+    "himalayas/product designer": "2026-12-03T11:33:29.886840+00:00",
+    "jobfound/all": "2026-12-03T11:33:29.886840+00:00",
+    "jobicy/designer": "2026-12-03T11:33:29.886840+00:00",
+    "jobspresso/design": "2026-12-03T11:33:29.886840+00:00",
+    "nodesk/design": "2026-12-03T11:33:29.886840+00:00",
+    "remoteok/design": "2026-12-03T11:33:29.886840+00:00",
+    "remotive/design": "2026-12-03T11:33:29.886840+00:00",
+    "uxjobs/design": "2026-12-03T11:33:29.886840+00:00",
+    "weworkremotely/remote-design-jobs": "2026-12-03T11:33:29.886840+00:00",
+    "workingnomads/design": "2026-12-03T11:33:29.886840+00:00"
   },
   "runs": [
-    {
-      "discovered": 15659,
-      "failed": 0,
-      "matched": 96,
-      "mode": "send",
-      "new_unsent": 77,
-      "sent": 0,
-      "started_at": "2026-11-15T01:54:04.327020+00:00"
-    },
     {
       "discovered": 15653,
       "failed": 0,
@@ -461,6 +452,15 @@
       "new_unsent": 67,
       "sent": 1,
       "started_at": "2026-12-02T08:59:49.803870+00:00"
+    },
+    {
+      "discovered": 15741,
+      "failed": 0,
+      "matched": 88,
+      "mode": "send",
+      "new_unsent": 68,
+      "sent": 3,
+      "started_at": "2026-12-03T11:33:29.886840+00:00"
     }
   ],
   "sent": {
@@ -1268,6 +1268,18 @@
       "url": "https://jobfound.org/job/more-retail-private-limited-is-hiring-for-product-designer-bengaluru-karnataka-india-india-23-october-2026",
       "verified": true
     },
+    "mufg pension market services|product designer|india": {
+      "company": "MUFG Pension & Market Services",
+      "message_id": "<010001a23baed51e-59c116c7-3695-4cf8-94d1-b9c368216fd4-000000@email.amazonses.com>",
+      "score": 67.0,
+      "sent_at": "2026-12-03T11:33:29.886840+00:00",
+      "source_key": "uxjobs:mufg pension & market services:product-designer-mufg-pension-market-services-4yd1gf",
+      "thread_id": "29dcb0cb-a890-4d63-b9ad-e35fa9acc959",
+      "tier": "Good",
+      "title": "Product Designer",
+      "url": "https://hcmn.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/16443",
+      "verified": true
+    },
     "namma yatri|product designer|bengaluru karnataka india": {
       "company": "Namma Yatri",
       "message_id": "<010001a186794a01-a7d2f377-bf94-46fb-9167-fe3aa0acabc1-000000@email.amazonses.com>",
@@ -1494,6 +1506,30 @@
       "tier": "Strong",
       "title": "Product Designer",
       "url": "https://jobfound.org/job/slice-is-hiring-for-product-designer-bengaluru-karnataka-india-india-23-october-2026",
+      "verified": true
+    },
+    "smartsheet|product designer ii|bangalore india": {
+      "company": "Smartsheet",
+      "message_id": "<010001a23baed2aa-47124863-83ed-420c-a81a-6e80fa74b4d9-000000@email.amazonses.com>",
+      "score": 85.0,
+      "sent_at": "2026-12-03T11:33:29.886840+00:00",
+      "source_key": "greenhouse:smartsheet:8441388",
+      "thread_id": "4bcd544f-e8ff-4a72-a95f-645fa7199d08",
+      "tier": "Strong",
+      "title": "Product Designer II",
+      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8441388",
+      "verified": true
+    },
+    "smartsheet|product designer i|bangalore india": {
+      "company": "Smartsheet",
+      "message_id": "<010001a23baed099-c0bbcabc-84f9-4e51-9f52-a1506fb4fd45-000000@email.amazonses.com>",
+      "score": 91.0,
+      "sent_at": "2026-12-03T11:33:29.886840+00:00",
+      "source_key": "greenhouse:smartsheet:8441353",
+      "thread_id": "ccc2298d-ccc1-480d-88f4-35d2215ba6ae",
+      "tier": "Strong",
+      "title": "Product Designer I",
+      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8441353",
       "verified": true
     },
     "staffnix|product designer bdes mdes from tier1 college nit nift iit only eligible b2c experience mandatory|pune city maharashtra india": {
