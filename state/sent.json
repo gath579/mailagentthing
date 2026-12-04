@@ -1,26 +1,17 @@
 {
   "feeds_fetched": {
-    "himalayas/product designer": "2026-12-04T07:54:34.650844+00:00",
-    "jobfound/all": "2026-12-04T07:54:34.650844+00:00",
-    "jobicy/designer": "2026-12-04T07:54:34.650844+00:00",
-    "jobspresso/design": "2026-12-04T07:54:34.650844+00:00",
-    "nodesk/design": "2026-12-04T07:54:34.650844+00:00",
-    "remoteok/design": "2026-12-04T07:54:34.650844+00:00",
-    "remotive/design": "2026-12-04T07:54:34.650844+00:00",
-    "uxjobs/design": "2026-12-04T07:54:34.650844+00:00",
-    "weworkremotely/remote-design-jobs": "2026-12-04T07:54:34.650844+00:00",
-    "workingnomads/design": "2026-12-04T07:54:34.650844+00:00"
+    "himalayas/product designer": "2026-12-04T16:58:43.475649+00:00",
+    "jobfound/all": "2026-12-04T16:58:43.475649+00:00",
+    "jobicy/designer": "2026-12-04T16:58:43.475649+00:00",
+    "jobspresso/design": "2026-12-04T16:58:43.475649+00:00",
+    "nodesk/design": "2026-12-04T16:58:43.475649+00:00",
+    "remoteok/design": "2026-12-04T16:58:43.475649+00:00",
+    "remotive/design": "2026-12-04T16:58:43.475649+00:00",
+    "uxjobs/design": "2026-12-04T16:58:43.475649+00:00",
+    "weworkremotely/remote-design-jobs": "2026-12-04T16:58:43.475649+00:00",
+    "workingnomads/design": "2026-12-04T16:58:43.475649+00:00"
   },
   "runs": [
-    {
-      "discovered": 15663,
-      "failed": 0,
-      "matched": 94,
-      "mode": "send",
-      "new_unsent": 75,
-      "sent": 0,
-      "started_at": "2026-11-15T17:08:04.429459+00:00"
-    },
     {
       "discovered": 11776,
       "failed": 0,
@@ -461,6 +452,15 @@
       "new_unsent": 66,
       "sent": 0,
       "started_at": "2026-12-04T07:54:34.650844+00:00"
+    },
+    {
+      "discovered": 14758,
+      "failed": 0,
+      "matched": 93,
+      "mode": "send",
+      "new_unsent": 71,
+      "sent": 1,
+      "started_at": "2026-12-04T16:58:43.475649+00:00"
     }
   ],
   "sent": {
@@ -1026,6 +1026,18 @@
       "tier": "Good",
       "title": "Product Designer",
       "url": "https://jobs.lever.co/jito/97151aba-e3eb-483d-b56c-34711b873760",
+      "verified": true
+    },
+    "jove|ux designer|remote in": {
+      "company": "Jove",
+      "message_id": "<010001a241ff741b-14eb1b7a-af83-43fb-a0b6-01e655ea4f14-000000@email.amazonses.com>",
+      "score": 69.0,
+      "sent_at": "2026-12-04T16:58:43.475649+00:00",
+      "source_key": "uxjobs:jove:ux-designer-jove-6m2f4i",
+      "thread_id": "34c388c5-3373-49c6-a3d4-81ed8e8dab46",
+      "tier": "Good",
+      "title": "UX Designer",
+      "url": "https://apply.workable.com/jove/j/0F4BDD5A4A/",
       "verified": true
     },
     "keka technologies|visual ui designer|hyderabad bengaluru": {
