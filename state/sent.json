@@ -1,26 +1,17 @@
 {
   "feeds_fetched": {
-    "himalayas/product designer": "2026-12-05T17:12:25.946018+00:00",
-    "jobfound/all": "2026-12-05T17:12:25.946018+00:00",
-    "jobicy/designer": "2026-12-05T17:12:25.946018+00:00",
-    "jobspresso/design": "2026-12-05T17:12:25.946018+00:00",
-    "nodesk/design": "2026-12-05T17:12:25.946018+00:00",
-    "remoteok/design": "2026-12-05T17:12:25.946018+00:00",
-    "remotive/design": "2026-12-05T17:12:25.946018+00:00",
-    "uxjobs/design": "2026-12-05T17:12:25.946018+00:00",
-    "weworkremotely/remote-design-jobs": "2026-12-05T17:12:25.946018+00:00",
-    "workingnomads/design": "2026-12-05T17:12:25.946018+00:00"
+    "himalayas/product designer": "2026-12-05T23:15:06.770723+00:00",
+    "jobfound/all": "2026-12-05T23:15:06.770723+00:00",
+    "jobicy/designer": "2026-12-05T23:15:06.770723+00:00",
+    "jobspresso/design": "2026-12-05T23:15:06.770723+00:00",
+    "nodesk/design": "2026-12-05T23:15:06.770723+00:00",
+    "remoteok/design": "2026-12-05T23:15:06.770723+00:00",
+    "remotive/design": "2026-12-05T23:15:06.770723+00:00",
+    "uxjobs/design": "2026-12-05T23:15:06.770723+00:00",
+    "weworkremotely/remote-design-jobs": "2026-12-05T23:15:06.770723+00:00",
+    "workingnomads/design": "2026-12-05T23:15:06.770723+00:00"
   },
   "runs": [
-    {
-      "discovered": 15633,
-      "failed": 0,
-      "matched": 98,
-      "mode": "send",
-      "new_unsent": 79,
-      "sent": 0,
-      "started_at": "2026-11-16T20:27:32.098591+00:00"
-    },
     {
       "discovered": 15638,
       "failed": 0,
@@ -461,6 +452,15 @@
       "new_unsent": 71,
       "sent": 0,
       "started_at": "2026-12-05T17:12:25.946018+00:00"
+    },
+    {
+      "discovered": 14778,
+      "failed": 0,
+      "matched": 93,
+      "mode": "send",
+      "new_unsent": 71,
+      "sent": 2,
+      "started_at": "2026-12-05T23:15:06.770723+00:00"
     }
   ],
   "sent": {
@@ -858,6 +858,18 @@
       "tier": "Good",
       "title": "Associate UI/UX Designer in Thane, Navi Mumbai, Vashi, Panvel",
       "url": "https://jobfound.org/job/envision-next-is-hiring-for-associate-ui-ux-designer-in-thane-navi-mumbai-vashi-panvel-panvel-maharashtra-india-india-27-october-2026",
+      "verified": true
+    },
+    "esko|user experience designer i|bangalore karnataka india": {
+      "company": "Esko",
+      "message_id": "<010001a2487df104-1497f6ef-7ddc-42e8-b8ae-3ec078b18866-000000@email.amazonses.com>",
+      "score": 63.0,
+      "sent_at": "2026-12-05T23:15:06.770723+00:00",
+      "source_key": "uxjobs:esko:user-experience-designer-i-esko-eaoa19",
+      "thread_id": "5bd44dee-ce70-4556-a1b0-114970ed4a89",
+      "tier": "Good",
+      "title": "User Experience Designer I",
+      "url": "https://veralto.wd1.myworkdayjobs.com/EskoJobs/job/Bangalore-Karnataka-India/User-Experience-Designer-I_R10269599",
       "verified": true
     },
     "fluid touch pte ltd|ui ux designer|hyderabad telangana india": {
@@ -1434,6 +1446,18 @@
       "tier": "Strong",
       "title": "UX/UI Designer",
       "url": "https://jobfound.org/job/rightsteps-app-is-hiring-for-ux-ui-designer-india-india-28-october-2026",
+      "verified": true
+    },
+    "rockwell automation|user experience designer|pune india": {
+      "company": "Rockwell Automation",
+      "message_id": "<010001a2487dee97-20175e99-94f2-4c25-9700-8b98ea160f5a-000000@email.amazonses.com>",
+      "score": 65.0,
+      "sent_at": "2026-12-05T23:15:06.770723+00:00",
+      "source_key": "uxjobs:rockwell automation:user-experience-designer-rockwell-automation-q5wmb6",
+      "thread_id": "4073d48a-7707-452e-ac09-d7879a9fc662",
+      "tier": "Good",
+      "title": "User Experience Designer",
+      "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Pune-India/User-Experience-Designer_R26-8999",
       "verified": true
     },
     "route mobile limited|product designer|mumbai metropolitan region india": {
