@@ -1,26 +1,17 @@
 {
   "feeds_fetched": {
-    "himalayas/product designer": "2026-12-07T03:28:30.215552+00:00",
-    "jobfound/all": "2026-12-07T03:28:30.215552+00:00",
-    "jobicy/designer": "2026-12-06T21:52:07.285389+00:00",
-    "jobspresso/design": "2026-12-06T21:52:07.285389+00:00",
-    "nodesk/design": "2026-12-07T03:28:30.215552+00:00",
-    "remoteok/design": "2026-12-07T03:28:30.215552+00:00",
-    "remotive/design": "2026-12-06T21:52:07.285389+00:00",
-    "uxjobs/design": "2026-12-06T21:52:07.285389+00:00",
-    "weworkremotely/remote-design-jobs": "2026-12-07T03:28:30.215552+00:00",
-    "workingnomads/design": "2026-12-07T03:28:30.215552+00:00"
+    "himalayas/product designer": "2026-12-07T15:17:01.533377+00:00",
+    "jobfound/all": "2026-12-07T15:17:01.533377+00:00",
+    "jobicy/designer": "2026-12-07T15:17:01.533377+00:00",
+    "jobspresso/design": "2026-12-07T15:17:01.533377+00:00",
+    "nodesk/design": "2026-12-07T15:17:01.533377+00:00",
+    "remoteok/design": "2026-12-07T15:17:01.533377+00:00",
+    "remotive/design": "2026-12-07T15:17:01.533377+00:00",
+    "uxjobs/design": "2026-12-07T15:17:01.533377+00:00",
+    "weworkremotely/remote-design-jobs": "2026-12-07T15:17:01.533377+00:00",
+    "workingnomads/design": "2026-12-07T15:17:01.533377+00:00"
   },
   "runs": [
-    {
-      "discovered": 15340,
-      "failed": 0,
-      "matched": 87,
-      "mode": "send",
-      "new_unsent": 70,
-      "sent": 0,
-      "started_at": "2026-11-18T13:56:20.009276+00:00"
-    },
     {
       "discovered": 15355,
       "failed": 0,
@@ -461,6 +452,15 @@
       "new_unsent": 3,
       "sent": 1,
       "started_at": "2026-12-07T03:28:30.215552+00:00"
+    },
+    {
+      "discovered": 14719,
+      "failed": 0,
+      "matched": 92,
+      "mode": "send",
+      "new_unsent": 68,
+      "sent": 1,
+      "started_at": "2026-12-07T15:17:01.533377+00:00"
     }
   ],
   "sent": {
@@ -1566,6 +1566,18 @@
       "tier": "Strong",
       "title": "Product Designer I",
       "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8441353",
+      "verified": true
+    },
+    "smiths group|ui ux designer|bengaluru in": {
+      "company": "Smiths Group",
+      "message_id": "<010001a25115a098-4c85cbd7-d787-4f30-9a5a-019286658714-000000@email.amazonses.com>",
+      "score": 72.0,
+      "sent_at": "2026-12-07T15:17:01.533377+00:00",
+      "source_key": "uxjobs:smiths group:ui-ux-designer-smiths-group-1uisqn",
+      "thread_id": "7fe44ed5-5f43-49bb-bd07-0a996d0531a2",
+      "tier": "Good",
+      "title": "UI/UX Designer",
+      "url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000165629634",
       "verified": true
     },
     "staffnix|product designer bdes mdes from tier1 college nit nift iit only eligible b2c experience mandatory|pune city maharashtra india": {
