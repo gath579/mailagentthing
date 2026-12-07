@@ -1,26 +1,17 @@
 {
   "feeds_fetched": {
-    "himalayas/product designer": "2026-12-06T21:52:07.285389+00:00",
-    "jobfound/all": "2026-12-06T21:52:07.285389+00:00",
+    "himalayas/product designer": "2026-12-07T03:28:30.215552+00:00",
+    "jobfound/all": "2026-12-07T03:28:30.215552+00:00",
     "jobicy/designer": "2026-12-06T21:52:07.285389+00:00",
     "jobspresso/design": "2026-12-06T21:52:07.285389+00:00",
-    "nodesk/design": "2026-12-06T21:52:07.285389+00:00",
-    "remoteok/design": "2026-12-06T21:52:07.285389+00:00",
+    "nodesk/design": "2026-12-07T03:28:30.215552+00:00",
+    "remoteok/design": "2026-12-07T03:28:30.215552+00:00",
     "remotive/design": "2026-12-06T21:52:07.285389+00:00",
     "uxjobs/design": "2026-12-06T21:52:07.285389+00:00",
-    "weworkremotely/remote-design-jobs": "2026-12-06T21:52:07.285389+00:00",
-    "workingnomads/design": "2026-12-06T21:52:07.285389+00:00"
+    "weworkremotely/remote-design-jobs": "2026-12-07T03:28:30.215552+00:00",
+    "workingnomads/design": "2026-12-07T03:28:30.215552+00:00"
   },
   "runs": [
-    {
-      "discovered": 15564,
-      "failed": 0,
-      "matched": 97,
-      "mode": "send",
-      "new_unsent": 80,
-      "sent": 1,
-      "started_at": "2026-11-18T04:17:57.994195+00:00"
-    },
     {
       "discovered": 15340,
       "failed": 0,
@@ -461,6 +452,15 @@
       "new_unsent": 69,
       "sent": 0,
       "started_at": "2026-12-06T21:52:07.285389+00:00"
+    },
+    {
+      "discovered": 10713,
+      "failed": 0,
+      "matched": 6,
+      "mode": "send",
+      "new_unsent": 3,
+      "sent": 1,
+      "started_at": "2026-12-07T03:28:30.215552+00:00"
     }
   ],
   "sent": {
@@ -1626,6 +1626,18 @@
       "tier": "Strong",
       "title": "UI/UX Designer (Landing Pages & Growth)",
       "url": "https://jobfound.org/job/supr-is-hiring-for-ui-ux-designer-landing-pages-growth-noida-uttar-pradesh-india-india-27-october-2026",
+      "verified": true
+    },
+    "tailscale|product designer docs learning|remote anywhere in the world": {
+      "company": "Tailscale",
+      "message_id": "<010001a24e8bf01c-8eab730f-0dbb-4749-b134-b6555d2a7a76-000000@email.amazonses.com>",
+      "score": 78.0,
+      "sent_at": "2026-12-07T03:28:30.215552+00:00",
+      "source_key": "weworkremotely:tailscale:https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1",
+      "thread_id": "cbd5c8e8-e41d-416e-9090-359172d774a9",
+      "tier": "Possible",
+      "title": "Product Designer, Docs & Learning",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-product-designer-docs-learning-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "verified": true
     },
     "tebra|product designer|remote anywhere in the world": {
