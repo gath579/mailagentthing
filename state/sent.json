@@ -1,26 +1,17 @@
 {
   "feeds_fetched": {
-    "himalayas/product designer": "2026-12-08T04:27:04.353986+00:00",
-    "jobfound/all": "2026-12-08T04:27:04.353986+00:00",
-    "jobicy/designer": "2026-12-08T04:27:04.353986+00:00",
-    "jobspresso/design": "2026-12-08T04:27:04.353986+00:00",
-    "nodesk/design": "2026-12-08T04:27:04.353986+00:00",
-    "remoteok/design": "2026-12-08T04:27:04.353986+00:00",
-    "remotive/design": "2026-12-08T04:27:04.353986+00:00",
-    "uxjobs/design": "2026-12-08T04:27:04.353986+00:00",
-    "weworkremotely/remote-design-jobs": "2026-12-08T04:27:04.353986+00:00",
-    "workingnomads/design": "2026-12-08T04:27:04.353986+00:00"
+    "himalayas/product designer": "2026-12-08T16:41:36.297847+00:00",
+    "jobfound/all": "2026-12-08T16:41:36.297847+00:00",
+    "jobicy/designer": "2026-12-08T16:41:36.297847+00:00",
+    "jobspresso/design": "2026-12-08T16:41:36.297847+00:00",
+    "nodesk/design": "2026-12-08T16:41:36.297847+00:00",
+    "remoteok/design": "2026-12-08T16:41:36.297847+00:00",
+    "remotive/design": "2026-12-08T16:41:36.297847+00:00",
+    "uxjobs/design": "2026-12-08T16:41:36.297847+00:00",
+    "weworkremotely/remote-design-jobs": "2026-12-08T16:41:36.297847+00:00",
+    "workingnomads/design": "2026-12-08T16:41:36.297847+00:00"
   },
   "runs": [
-    {
-      "discovered": 11728,
-      "failed": 0,
-      "matched": 1,
-      "mode": "send",
-      "new_unsent": 1,
-      "sent": 0,
-      "started_at": "2026-11-19T03:24:43.460500+00:00"
-    },
     {
       "discovered": 15355,
       "failed": 0,
@@ -461,6 +452,15 @@
       "new_unsent": 69,
       "sent": 1,
       "started_at": "2026-12-08T04:27:04.353986+00:00"
+    },
+    {
+      "discovered": 14703,
+      "failed": 0,
+      "matched": 94,
+      "mode": "send",
+      "new_unsent": 68,
+      "sent": 1,
+      "started_at": "2026-12-08T16:41:36.297847+00:00"
     }
   ],
   "sent": {
@@ -522,6 +522,18 @@
       "tier": "Good",
       "title": "Product Designer",
       "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Product-Designer_14969243",
+      "verified": true
+    },
+    "act|ai phone product designer|remote in": {
+      "company": "Act",
+      "message_id": "<010001a256895bb1-afefe0cf-cdd8-4a5f-bef1-bdcbe6a5895c-000000@email.amazonses.com>",
+      "score": 71.0,
+      "sent_at": "2026-12-08T16:41:36.297847+00:00",
+      "source_key": "uxjobs:act:ai-phone-product-designer-act-gp60y1",
+      "thread_id": "80bbc5c4-5861-4d25-b080-28bb79b52979",
+      "tier": "Good",
+      "title": "AI Phone - Product Designer",
+      "url": "https://jobs.ashbyhq.com/actcareers/f30d94ed-78f7-4778-a3fd-68159b33aac8",
       "verified": true
     },
     "aifise|product designer|bhilai chhattisgarh india": {
