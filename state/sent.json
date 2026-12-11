@@ -1,26 +1,17 @@
 {
   "feeds_fetched": {
-    "himalayas/product designer": "2026-12-10T06:52:31.877809+00:00",
-    "jobfound/all": "2026-12-10T06:52:31.877809+00:00",
-    "jobicy/designer": "2026-12-10T06:52:31.877809+00:00",
-    "jobspresso/design": "2026-12-10T06:52:31.877809+00:00",
-    "nodesk/design": "2026-12-10T06:52:31.877809+00:00",
-    "remoteok/design": "2026-12-10T06:52:31.877809+00:00",
-    "remotive/design": "2026-12-10T06:52:31.877809+00:00",
-    "uxjobs/design": "2026-12-10T06:52:31.877809+00:00",
-    "weworkremotely/remote-design-jobs": "2026-12-10T06:52:31.877809+00:00",
-    "workingnomads/design": "2026-12-10T06:52:31.877809+00:00"
+    "himalayas/product designer": "2026-12-11T00:07:59.343368+00:00",
+    "jobfound/all": "2026-12-11T00:07:59.343368+00:00",
+    "jobicy/designer": "2026-12-11T00:07:59.343368+00:00",
+    "jobspresso/design": "2026-12-11T00:07:59.343368+00:00",
+    "nodesk/design": "2026-12-11T00:07:59.343368+00:00",
+    "remoteok/design": "2026-12-11T00:07:59.343368+00:00",
+    "remotive/design": "2026-12-11T00:07:59.343368+00:00",
+    "uxjobs/design": "2026-12-11T00:07:59.343368+00:00",
+    "weworkremotely/remote-design-jobs": "2026-12-11T00:07:59.343368+00:00",
+    "workingnomads/design": "2026-12-11T00:07:59.343368+00:00"
   },
   "runs": [
-    {
-      "discovered": 15344,
-      "failed": 0,
-      "matched": 90,
-      "mode": "send",
-      "new_unsent": 72,
-      "sent": 0,
-      "started_at": "2026-11-20T11:35:52.202597+00:00"
-    },
     {
       "discovered": 15433,
       "failed": 0,
@@ -461,6 +452,15 @@
       "new_unsent": 67,
       "sent": 0,
       "started_at": "2026-12-10T06:52:31.877809+00:00"
+    },
+    {
+      "discovered": 14464,
+      "failed": 0,
+      "matched": 90,
+      "mode": "send",
+      "new_unsent": 69,
+      "sent": 1,
+      "started_at": "2026-12-11T00:07:59.343368+00:00"
     }
   ],
   "sent": {
@@ -1026,6 +1026,18 @@
       "tier": "Strong",
       "title": "AI interaction designer",
       "url": "https://jobfound.org/job/infosys-is-hiring-for-ai-interaction-designer-pune-division-maharashtra-india-india-28-october-2026",
+      "verified": true
+    },
+    "inxite out|ui ux designer|bengaluru": {
+      "company": "Inxite Out",
+      "message_id": "<010001a2626e1566-7cac547d-daa8-4849-995a-f37303314ee2-000000@email.amazonses.com>",
+      "score": 64.0,
+      "sent_at": "2026-12-11T00:07:59.343368+00:00",
+      "source_key": "uxjobs:inxite out:ui-ux-designer-inxite-out-hbtrx2",
+      "thread_id": "738c77cc-fbed-4485-be57-615cb429694e",
+      "tier": "Good",
+      "title": "UI/UX Designer",
+      "url": "https://inxiteout.keka.com/careers/jobdetails/94476",
       "verified": true
     },
     "jiostar|product designer design systems|bengaluru karnataka india": {
