@@ -1,26 +1,17 @@
 {
   "feeds_fetched": {
-    "himalayas/product designer": "2026-12-11T15:01:39.093457+00:00",
-    "jobfound/all": "2026-12-11T15:01:39.093457+00:00",
-    "jobicy/designer": "2026-12-11T15:01:39.093457+00:00",
-    "jobspresso/design": "2026-12-11T15:01:39.093457+00:00",
-    "nodesk/design": "2026-12-11T15:01:39.093457+00:00",
-    "remoteok/design": "2026-12-11T15:01:39.093457+00:00",
-    "remotive/design": "2026-12-11T15:01:39.093457+00:00",
-    "uxjobs/design": "2026-12-11T15:01:39.093457+00:00",
-    "weworkremotely/remote-design-jobs": "2026-12-11T15:01:39.093457+00:00",
-    "workingnomads/design": "2026-12-11T15:01:39.093457+00:00"
+    "himalayas/product designer": "2026-12-12T07:43:04.262026+00:00",
+    "jobfound/all": "2026-12-12T07:43:04.262026+00:00",
+    "jobicy/designer": "2026-12-12T07:43:04.262026+00:00",
+    "jobspresso/design": "2026-12-12T07:43:04.262026+00:00",
+    "nodesk/design": "2026-12-12T07:43:04.262026+00:00",
+    "remoteok/design": "2026-12-12T07:43:04.262026+00:00",
+    "remotive/design": "2026-12-12T07:43:04.262026+00:00",
+    "uxjobs/design": "2026-12-12T07:43:04.262026+00:00",
+    "weworkremotely/remote-design-jobs": "2026-12-12T07:43:04.262026+00:00",
+    "workingnomads/design": "2026-12-12T07:43:04.262026+00:00"
   },
   "runs": [
-    {
-      "discovered": 11928,
-      "failed": 0,
-      "matched": 2,
-      "mode": "send",
-      "new_unsent": 1,
-      "sent": 0,
-      "started_at": "2026-11-21T01:31:45.375647+00:00"
-    },
     {
       "discovered": 15794,
       "failed": 0,
@@ -461,6 +452,15 @@
       "new_unsent": 71,
       "sent": 0,
       "started_at": "2026-12-11T15:01:39.093457+00:00"
+    },
+    {
+      "discovered": 14723,
+      "failed": 0,
+      "matched": 91,
+      "mode": "send",
+      "new_unsent": 68,
+      "sent": 1,
+      "started_at": "2026-12-12T07:43:04.262026+00:00"
     }
   ],
   "sent": {
@@ -582,6 +582,18 @@
       "tier": "Good",
       "title": "UI/UX Designer",
       "url": "https://arthanergy.keka.com/careers/jobdetails/170096",
+      "verified": true
+    },
+    "benchmark construction technology|ui ux designer|remote in": {
+      "company": "Benchmark Construction Technology",
+      "message_id": "<010001a26934f78d-4152cd45-510a-4c5b-9138-9787cc3b529d-000000@email.amazonses.com>",
+      "score": 71.0,
+      "sent_at": "2026-12-12T07:43:04.262026+00:00",
+      "source_key": "uxjobs:benchmark construction technology:ui-ux-designer-benchmark-construction-technology-pggygq",
+      "thread_id": "771c52ef-d760-45e0-9f0b-cb04ef8241e2",
+      "tier": "Good",
+      "title": "UI/UX Designer",
+      "url": "https://ats.rippling.com/benchmark-construction-technology/jobs/3ec4831f-aa69-4e76-b0ca-114401dfd0b2",
       "verified": true
     },
     "blueprint|product designer mobile desktop experiences|united states remote global remote": {
