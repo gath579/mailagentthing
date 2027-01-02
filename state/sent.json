@@ -1,26 +1,17 @@
 {
   "feeds_fetched": {
-    "himalayas/product designer": "2027-01-02T03:28:01.250955+00:00",
-    "jobfound/all": "2027-01-02T03:28:01.250955+00:00",
-    "jobicy/designer": "2027-01-01T22:44:13.393170+00:00",
-    "jobspresso/design": "2027-01-01T22:44:13.393170+00:00",
-    "nodesk/design": "2027-01-02T03:28:01.250955+00:00",
-    "remoteok/design": "2027-01-02T03:28:01.250955+00:00",
-    "remotive/design": "2027-01-01T22:44:13.393170+00:00",
-    "uxjobs/design": "2027-01-01T22:44:13.393170+00:00",
-    "weworkremotely/remote-design-jobs": "2027-01-02T03:28:01.250955+00:00",
-    "workingnomads/design": "2027-01-02T03:28:01.250955+00:00"
+    "himalayas/product designer": "2027-01-02T11:27:43.796685+00:00",
+    "jobfound/all": "2027-01-02T11:27:43.796685+00:00",
+    "jobicy/designer": "2027-01-02T11:27:43.796685+00:00",
+    "jobspresso/design": "2027-01-02T11:27:43.796685+00:00",
+    "nodesk/design": "2027-01-02T11:27:43.796685+00:00",
+    "remoteok/design": "2027-01-02T11:27:43.796685+00:00",
+    "remotive/design": "2027-01-02T11:27:43.796685+00:00",
+    "uxjobs/design": "2027-01-02T11:27:43.796685+00:00",
+    "weworkremotely/remote-design-jobs": "2027-01-02T11:27:43.796685+00:00",
+    "workingnomads/design": "2027-01-02T11:27:43.796685+00:00"
   },
   "runs": [
-    {
-      "discovered": 10018,
-      "failed": 0,
-      "matched": 4,
-      "mode": "send",
-      "new_unsent": 1,
-      "sent": 0,
-      "started_at": "2026-12-19T23:53:27.713320+00:00"
-    },
     {
       "discovered": 10437,
       "failed": 0,
@@ -461,6 +452,15 @@
       "new_unsent": 2,
       "sent": 0,
       "started_at": "2027-01-02T03:28:01.250955+00:00"
+    },
+    {
+      "discovered": 10023,
+      "failed": 0,
+      "matched": 4,
+      "mode": "send",
+      "new_unsent": 2,
+      "sent": 0,
+      "started_at": "2027-01-02T11:27:43.796685+00:00"
     }
   ],
   "sent": {
